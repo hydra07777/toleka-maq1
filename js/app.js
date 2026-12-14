@@ -52,7 +52,7 @@ class App {
    * alors visible) ou sur un vrai mobile (le cadre doit prendre tout
    * l'écran, sans bordure ni barre d'état simulée).
    *
-   * On mesure donc le cadre lui-même.
+   * On mesure donc le cadre lui-même. super
    */
   watchLayout() {
     const apply = () => {
@@ -130,15 +130,15 @@ class App {
 
     const tabs = isDriver
       ? [
-          { id: 'driver-home', icon: 'bolt', label: 'Courses' },
-          { id: 'driver-earnings', icon: 'wallet', label: 'Gains' },
-          { id: 'profile', icon: 'user', label: 'Profil' },
-        ]
+        { id: 'driver-home', icon: 'bolt', label: 'Courses' },
+        { id: 'driver-earnings', icon: 'wallet', label: 'Gains' },
+        { id: 'profile', icon: 'user', label: 'Profil' },
+      ]
       : [
-          { id: 'home', icon: 'home', label: 'Accueil' },
-          { id: 'history', icon: 'history', label: 'Commandes' },
-          { id: 'profile', icon: 'user', label: 'Profil' },
-        ];
+        { id: 'home', icon: 'home', label: 'Accueil' },
+        { id: 'history', icon: 'history', label: 'Commandes' },
+        { id: 'profile', icon: 'user', label: 'Profil' },
+      ];
 
     this.tabbarEl.innerHTML = tabs
       .map(
